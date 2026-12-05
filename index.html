@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CareLog — One-tap baby log</title>
+<meta name="description" content="Log feeding, sleep, diapers and WHO growth in one tap. No account, everything stays on your phone.">
+<style>
+  :root{
+    --gold:#F0B429; --gold-deep:#C97A0A; --gold-soft:#FCD25A;
+    --cream:#FFF8E9; --ink:#3A2A1A; --ink-soft:#7A4E22;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh; display:flex; align-items:center; justify-content:center;
+    padding:32px 20px;
+    background:
+      radial-gradient(1200px 600px at 50% -10%, #FFE7A8 0%, transparent 60%),
+      linear-gradient(180deg,#FFF8E9 0%,#FFF1D6 100%);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  .card{
+    width:100%; max-width:460px; text-align:center;
+    background:rgba(255,255,255,.72);
+    border:1px solid rgba(201,122,10,.18);
+    border-radius:28px; padding:40px 28px 30px;
+    box-shadow:0 30px 80px rgba(122,78,34,.14), 0 2px 0 rgba(255,255,255,.8) inset;
+    backdrop-filter:blur(8px);
+  }
+  .icon{
+    width:96px; height:96px; border-radius:22px; display:block; margin:0 auto 18px;
+    box-shadow:0 14px 30px rgba(201,122,10,.28), 0 0 0 1px rgba(201,122,10,.18);
+  }
+  h1{font-size:30px; line-height:1.1; margin:0 0 8px; letter-spacing:.01em}
+  .tag{font-size:16px; line-height:1.45; color:var(--ink-soft); margin:0 auto 26px; max-width:340px}
+  .tag b{color:var(--ink)}
+  .store{
+    display:flex; align-items:center; gap:12px; justify-content:center;
+    width:100%; max-width:320px; margin:12px auto; padding:13px 20px;
+    background:#14110D; color:#fff; text-decoration:none;
+    border-radius:16px; font-weight:600;
+    box-shadow:0 10px 24px rgba(20,17,13,.18);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .store:hover{transform:translateY(-1px); box-shadow:0 14px 30px rgba(20,17,13,.24)}
+  .store svg{width:26px; height:26px; flex:0 0 26px}
+  .store span{display:block; text-align:left; line-height:1.12}
+  .store small{display:block; font-size:10.5px; font-weight:500; opacity:.72; letter-spacing:.06em; text-transform:uppercase}
+  .store strong{display:block; font-size:17px; letter-spacing:.01em}
+  .hint{font-size:12.5px; color:var(--ink-soft); margin:20px 0 0; opacity:.85}
+  .footer{margin-top:22px; font-size:12.5px; color:var(--ink-soft)}
+  .footer a{color:var(--gold-deep); text-decoration:none; margin:0 8px}
+  .footer a:hover{text-decoration:underline}
+  .rule{width:64px; height:2px; margin:24px auto 16px; border-radius:2px;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+</style>
+</head>
+<body>
+  <main class="card">
+    <img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0a/02/5b/0a025bb5-aff2-c1a7-ca13-ea4ab39da32c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" alt="CareLog app icon">
+    <h1>CareLog</h1>
+    <p class="tag">Log <b>feeding, sleep, diapers and WHO growth</b> in one tap.<br>No account. Everything stays on your phone.</p>
+
+    <a class="store" id="ios" href="https://apps.apple.com/app/id6761301163" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.365 12.79c-.02-2.02 1.65-2.99 1.72-3.04-.94-1.37-2.4-1.56-2.92-1.58-1.24-.13-2.42.73-3.05.73-.63 0-1.6-.71-2.63-.69-1.35.02-2.6.78-3.29 1.99-1.4 2.43-.36 6.03 1.01 8 0 0 .67 1.17 1.64 1.17.65 0 .9-.42 1.69-.42.79 0 1.01.42 1.7.41.7-.01 1.14-1.17 1.57-1.72.5-.64.7-1.26.71-1.29-.02-.01-1.36-.52-1.38-2.06zM14.4 6.4c.28-.34.47-.81.42-1.28-.41.02-.9.27-1.19.61-.26.3-.49.78-.43 1.24.46.04.93-.23 1.2-.57z"/></svg>
+      <span><small>Download on the</small><strong>App Store</strong></span>
+    </a>
+
+    <a class="store" id="android" href="https://play.google.com/store/apps/details?id=com.gracebaby.care.log&referrer=utm_source%3Dtiktok%26utm_medium%3Dbio%26utm_campaign%3Dsea" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.4c-.2.2-.3.5-.3.9v17.4c0 .4.1.7.3.9l.1.1 9.8-9.8v-.2L3.7 2.3l-.1.1zm13.2 6.6-2.7-2.7-9.6 9.6 12.3-6.9zm0 6.1-12.3-6.9 9.6 9.6 2.7-2.7zm1.7-1 3-1.7c.6-.3.6-1.1 0-1.4l-3-1.7-2.9 2.9 2.9 2.9z"/></svg>
+      <span><small>Get it on</small><strong>Google Play</strong></span>
+    </a>
+
+    <p class="hint" id="hint">On your phone, the matching store opens first.</p>
+
+    <div class="rule"></div>
+    <div class="footer">
+      <a href="privacy_google_en.html">Privacy</a>
+      <a href="support_en.html">Support</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var android = /Android/i.test(ua);
+      var iosEl = document.getElementById('ios');
+      var andEl = document.getElementById('android');
+      var hint = document.getElementById('hint');
+      if (ios) {
+        hint.textContent = 'Tap App Store to install CareLog.';
+        iosEl.style.order = '-1';
+      } else if (android) {
+        hint.textContent = 'Tap Google Play to install CareLog.';
+        andEl.style.order = '-1';
+      } else {
+        hint.textContent = 'Pick your phone: iPhone or Android.';
+      }
+    })();
+  </script>
+</body>
+</html>
